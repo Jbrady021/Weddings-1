@@ -1,0 +1,2 @@
+[06-Apr-2025 19:20:14 UTC] PHP Warning:  Undefined array key "hash" in C:\Users\Jbrad\Local Sites\blueprint\app\public\wp-content\plugins\wpmudev-updates\includes\class-wpmudev-dashboard-api.php on line 1522
+[06-Apr-2025 19:20:14 UTC] PHP Warning:  Undefined array key "fails" in C:\Users\Jbrad\Local Sites\blueprint\app\public\wp-content\plugins\wpmudev-updates\includes\class-wpmudev-dashboard-api.php on line 1528
